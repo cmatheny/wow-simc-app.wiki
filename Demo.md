@@ -18,7 +18,7 @@ Relatively new protocol (2011) that allows bi-directional communication between 
 
 # Server Workflow
 
-![WebSocket Overview](https://github.com/cmatheny/wow-simc-app/blob/master/docs/images/workflow.png)
+![Server Workflow](https://github.com/cmatheny/wow-simc-app/blob/master/docs/images/workflow.png)
 
 # Docker Builds
 
