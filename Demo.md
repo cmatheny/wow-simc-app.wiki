@@ -20,6 +20,22 @@ Relatively new protocol (2011) that allows bi-directional communication between 
 
 ![WebSocket Overview](https://github.com/cmatheny/wow-simc-app/blob/master/docs/images/workflow.png)
 
+# Docker Builds
+
+### SimulationCraft Container
+* Built from Alpine Linux base image
+* Pulls most recent git commit on stable branch
+* Builds SimulationCraft executable from source code
+* Removes source code
+* Final image size ~62 MB
+
+### API Container
+* Built from SimulationCraft container base image
+* Built when SimulationCraft container or API source code is updated
+* Installs minimal Python and dependencies
+* Loads Python source files
+* runs run.py on execution
+* Final image size ~130 MB
 
 # Client-side demonstration
 
