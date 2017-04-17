@@ -34,7 +34,7 @@ Relatively new protocol (2011) that allows bi-directional communication between 
 * Built when SimulationCraft container or API source code is updated
 * Installs minimal Python and dependencies
 * Loads Python source files
-* runs run.py on execution
+* runs python with script run.py on execution
 * Final image size ~130 MB
 
 # Client-side demonstration
